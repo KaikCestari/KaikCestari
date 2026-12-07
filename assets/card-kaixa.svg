@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3FC27A"/><stop offset="1" stop-color="#0F2E2A"/></linearGradient>
+<radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3FC27A" stop-opacity="0.35"/><stop offset="1" stop-color="#3FC27A" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="418" height="228" rx="18" fill="#0D1117" stroke="#30363D"/>
+<rect x="1" y="1" width="418" height="228" rx="18" fill="url(#r)"/>
+<svg x="28" y="28" width="48" height="48" viewBox="0 0 1024 1024"><g transform="translate(0 0) scale(4.0)"><rect width="256" height="256" rx="64" fill="#0F2E2A"/><rect x="68" y="64" width="36" height="128" rx="6" fill="#FFFFFF"/><path d="M116 128 L168 64 L208 64 L156 128 Z" fill="#FFFFFF"/><path d="M116 128 L156 128 L208 192 L168 192 Z" fill="#3FC27A"/></g>
+</svg>
+<text x="90" y="50" font-size="22" font-weight="700" fill="#fff">Kaixa</text>
+<rect x="90" y="58" width="58" height="18" rx="9" fill="url(#g)" fill-opacity="0.9"/>
+<text x="119" y="71" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.6">NO AR</text>
+<text x="28" y="116" font-size="15" fill="#C9D1D9">Controle financeiro pelo WhatsApp</text>
+<text x="28" y="138" font-size="15" fill="#C9D1D9">para CPF e CNPJ, com IA.</text>
+<rect x="28" y="176" width="90" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="73" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">TypeScript</text><rect x="126.0" y="176" width="68" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="160" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">Fastify</text><rect x="201.8" y="176" width="46" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="225" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">Expo</text><rect x="255.4" y="176" width="90" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="300" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">PostgreSQL</text><rect x="353.4" y="176" width="31" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="369" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">IA</text>
+</svg>

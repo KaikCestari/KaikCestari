@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5B1F"/><stop offset="1" stop-color="#B83A0E"/></linearGradient>
+<radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#FF5B1F" stop-opacity="0.35"/><stop offset="1" stop-color="#FF5B1F" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="418" height="228" rx="18" fill="#0D1117" stroke="#30363D"/>
+<rect x="1" y="1" width="418" height="228" rx="18" fill="url(#r)"/>
+<svg x="28" y="28" width="48" height="48" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0B0B0C"/><g transform="translate(0 -5)"><path d="M170 116 L212 86 L342 86 L300 116 Z" fill="#FF8A5C"/>
+<path d="M300 116 L342 86 L342 376 L300 406 Z" fill="#B83A0E"/>
+<rect x="170" y="116" width="130" height="290" rx="6" fill="#FF5B1F"/>
+<path d="M212 218 L212 304 L274 261 Z" fill="#0B0B0C" stroke="#0B0B0C" stroke-width="10" stroke-linejoin="round"/></g></svg>
+<text x="90" y="50" font-size="22" font-weight="700" fill="#fff">Viral3D</text>
+<rect x="90" y="58" width="195" height="18" rx="9" fill="url(#g)" fill-opacity="0.9"/>
+<text x="187" y="71" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.6">EM DESENVOLVIMENTO · MIT</text>
+<text x="28" y="116" font-size="15" fill="#C9D1D9">Estúdio open source: de um tema a um</text>
+<text x="28" y="138" font-size="15" fill="#C9D1D9">vídeo vertical em 3D com agentes de IA.</text>
+<rect x="28" y="176" width="68" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="62" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">Next.js</text><rect x="103.80000000000001" y="176" width="75" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="141" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">Remotion</text><rect x="187.0" y="176" width="75" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="225" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">three.js</text><rect x="270.2" y="176" width="68" height="26" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/><text x="304" y="193" font-size="12.5" fill="#E6EDF3" text-anchor="middle">Whisper</text>
+</svg>
